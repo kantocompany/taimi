@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "2026-11-29",
-    "updated_at": "2026-11-29T00:00:00Z",
+    "version": "2026-12-03",
+    "updated_at": "2026-12-03T00:00:00Z",
     "currency": "USD",
     "schema_version": "1.2",
     "source": "https://taimi.market",
@@ -48,10 +48,10 @@
         "includes": {
           "premium_requests": null,
           "tokens_included": null,
-          "notes": "50x Plus usage, everything in Super, earliest access to all products & models"
+          "notes": "50x Plus usage, everything in Super, highest usage limits, earliest access to new features, priority access at peak times, ad-free scrolling on most surfaces"
         },
         "overage": {
-          "notes": "Third-party models in Cursor billed separately by usage",
+          "notes": "Third-party models in Grok Build billed separately",
           "unit": "request",
           "mechanism": "unverified",
           "input_per_million": null,
@@ -104,7 +104,7 @@
           "notes": "4x Plus usage, everything in Plus, latest Grok models, cloud agents & automations, code hosting & AI code reviews, third-party models at API list price, Grok Bot, faster Chat responses, AI image/video generation, ad-free scrolling on most surfaces, preferred @handle, higher reply boost"
         },
         "overage": {
-          "notes": "Third-party models in Cursor billed separately by usage",
+          "notes": "Third-party models in Grok Build billed separately",
           "unit": null,
           "mechanism": "unverified",
           "input_per_million": null,
@@ -125,10 +125,10 @@
         "includes": {
           "premium_requests": null,
           "tokens_included": null,
-          "notes": "15x Plus usage, everything in Premium, priority model access at peak times"
+          "notes": "15x Plus usage, everything in Premium, higher usage limits, early access to new features, faster responses at peak times, reduced ads on most surfaces"
         },
         "overage": {
-          "notes": "Third-party models in Cursor billed separately by usage",
+          "notes": "Third-party models in Grok Build billed separately",
           "unit": null,
           "mechanism": "unverified",
           "input_per_million": null,

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "2026-11-29",
-    "updated_at": "2026-11-29T00:00:00Z",
+    "version": "2026-12-03",
+    "updated_at": "2026-12-03T00:00:00Z",
     "currency": "USD",
     "schema_version": "1.2",
     "source": "https://taimi.market",
@@ -31,7 +31,7 @@
         "includes": {
           "premium_requests": null,
           "tokens_included": null,
-          "notes": "50 credits/mo; open-weight models (Qwen3 Coder Next, DeepSeek 3.2, MiniMax M2.1) and Claude Sonnet 4.5 (social login or AWS Builder ID sign-ups only); credits reset monthly, unused credits do not roll over; first upgrade to Pro: rest of month free plus 500 trial credits usable within 12 months; unavailable in AWS GovCloud regions"
+          "notes": "50 credits/mo; open-weight models and Claude Sonnet 4.5 (social login or AWS Builder ID sign-ups only); credits reset monthly, unused credits do not roll over; first upgrade to Pro: rest of month free plus 500 trial credits usable within 12 months; unavailable in AWS GovCloud regions"
         },
         "overage": null
       },
@@ -47,7 +47,7 @@
         "includes": {
           "premium_requests": null,
           "tokens_included": null,
-          "notes": "1,000 credits/mo; Auto, Claude Sonnet 5 and Claude Opus 5; credits reset monthly; GovCloud regions: ~20% higher price"
+          "notes": "1,000 credits/mo; Auto and premium models; credits reset monthly; GovCloud regions: ~20% higher price"
         },
         "overage": {
           "unit": "acu",
@@ -70,7 +70,7 @@
         "includes": {
           "premium_requests": null,
           "tokens_included": null,
-          "notes": "2,000 credits/mo; Auto, Claude Sonnet 5 and Claude Opus 5; credits reset monthly; GovCloud regions: ~20% higher price; Startup program: up to 1 year free (application required)"
+          "notes": "2,000 credits/mo; Auto and premium models; credits reset monthly; GovCloud regions: ~20% higher price; Startup program: up to 1 year free (application required)"
         },
         "overage": {
           "unit": "acu",
@@ -93,7 +93,7 @@
         "includes": {
           "premium_requests": null,
           "tokens_included": null,
-          "notes": "10,000 credits/mo; Auto, Claude Sonnet 5 and Claude Opus 5; credits reset monthly; GovCloud regions: ~20% higher price"
+          "notes": "10,000 credits/mo; Auto and premium models; credits reset monthly; GovCloud regions: ~20% higher price"
         },
         "overage": {
           "unit": "acu",
@@ -116,7 +116,7 @@
         "includes": {
           "premium_requests": null,
           "tokens_included": null,
-          "notes": "5,000 credits/mo; Auto, Claude Sonnet 5 and Claude Opus 5; credits reset monthly; GovCloud regions: ~20% higher price"
+          "notes": "5,000 credits/mo; Auto and premium models; credits reset monthly; GovCloud regions: ~20% higher price"
         },
         "overage": {
           "unit": "acu",

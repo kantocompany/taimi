@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "2026-11-29",
-    "updated_at": "2026-11-29T00:00:00Z",
+    "version": "2026-12-03",
+    "updated_at": "2026-12-03T00:00:00Z",
     "currency": "USD",
     "schema_version": "1.2",
     "source": "https://taimi.market",
@@ -31,7 +31,7 @@
         "includes": {
           "premium_requests": null,
           "tokens_included": null,
-          "notes": "Basic weekly rate limits; unlimited Tab completions; unlimited Command requests; Gemini 3.8 Flash, Gemini 3.7 Flash, Gemini 3.6 Flash, Gemini 3.1 Pro, Claude Sonnet & Opus 4.6, gpt-oss-120b; Claude Sonnet & Opus 4.6 and gpt-oss-120b to be removed 2026-11-30"
+          "notes": "Baseline agent quota refreshed weekly; unlimited Tab completions; unlimited Command requests; parallel background agents, subagents, browser use, scheduled tasks; app, CLI, IDE Extensions, Python SDK; Gemini 4 Hydrogen"
         },
         "overage": null
       },
@@ -47,7 +47,7 @@
         "includes": {
           "premium_requests": null,
           "tokens_included": null,
-          "notes": "Generous agent quota refreshed every 5 hours and higher weekly limits than Individual; optional AI credit overages above baseline quota; /boost deep reasoning, multi-agent teamwork, Remote Control; Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Argon, Gemini 4 Hydrogen, Orchestrator, Gemini 3.8 Flash; Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Argon and Orchestrator on paid plans or eligible premium-device trials; Claude Sonnet 5.5 & Opus 5.5 on non-trial subscriptions only; Gemini 4 Argon, Gemini 3.8 Flash, Claude Sonnet & Opus 4.6 (trial only) and GPT-OSS-120b to be removed 2026-11-30"
+          "notes": "Generous agent quota refreshed every 5 hours and higher weekly limits than Individual; optional AI credit overages above baseline quota; /boost deep reasoning, multi-agent teamwork, Remote Control; Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, Orchestrator; Gemini 4 Neon, Gemini 4 Carbon and Orchestrator on paid plans or eligible premium-device trials; Claude Sonnet 5.5 & Opus 5.5 on non-trial subscriptions only"
         },
         "overage": {
           "unit": null,
@@ -70,7 +70,7 @@
         "includes": {
           "premium_requests": null,
           "tokens_included": null,
-          "notes": "Ultra 5x tier: 5x usage limits vs Google AI Pro; highest agent quota refreshed every 5 hours and maximum weekly limits; flexible AI credit pool; Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Argon, Gemini 4 Hydrogen, Orchestrator, Gemini 3.8 Flash; full access to third-party partner models (Claude Sonnet 5.5 & Opus 5.5, GPT-OSS-120b); Gemini 4 Argon, Gemini 3.8 Flash and GPT-OSS-120b to be removed 2026-11-30"
+          "notes": "Ultra 5x tier: 5x usage limits vs Google AI Pro; highest agent quota refreshed every 5 hours and maximum weekly limits; flexible AI credit pool; Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, Orchestrator; full access to third-party partner models (Claude Sonnet 5.5 & Opus 5.5)"
         },
         "overage": {
           "unit": null,
@@ -106,7 +106,7 @@
         "includes": {
           "premium_requests": null,
           "tokens_included": null,
-          "notes": "Ultra 20x tier: 20x usage limits vs Google AI Pro; highest rate limits to agent model in Antigravity; flexible AI credit pool; Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Argon, Gemini 4 Hydrogen, Orchestrator, Gemini 3.8 Flash; full access to third-party partner models (Claude Sonnet 5.5 & Opus 5.5, GPT-OSS-120b); Gemini 4 Argon, Gemini 3.8 Flash and GPT-OSS-120b to be removed 2026-11-30"
+          "notes": "Ultra 20x tier: 20x usage limits vs Google AI Pro; highest rate limits to agent model in Antigravity; flexible AI credit pool; Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, Orchestrator; full access to third-party partner models (Claude Sonnet 5.5 & Opus 5.5)"
         },
         "overage": {
           "unit": null,
