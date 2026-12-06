@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Observation review brief: data changes since the last market update, mapped
-# to the observation bullets that mention each tool. A ⚠ line flags a plan
-# name a bullet still uses after that plan was removed or renamed.
+# to the observation bullets that mention each tool. A ⚠ line flags a plan or
+# tool name a bullet still uses after it was removed or renamed.
 #
 # Market update reads this before its observations review (the agent only
 # confirms the claims it chooses to check; the brief tells it what changed),
@@ -36,11 +36,14 @@ changes=$(for s in $slugs; do
     ($n // $o) as $cur | by_id($o) as $op | by_id($n) as $np |
     {
       slug: $s, tool: $cur.name,
-      aliases: ([$cur.name, ($cur.vendor.name // "")] | map(split(" ")[] | gsub("[^A-Za-z0-9+.-]"; ""))
+      # Old tool name (renames in place keep the slug) so bullets still using it are matched and flagged.
+      old_name: (if $o != null and $n != null and $o.name != $n.name then $o.name else null end),
+      aliases: ([$cur.name, ($o.name // ""), ($cur.vendor.name // "")] | map(split(" ")[] | gsub("[^A-Za-z0-9+.-]"; ""))
                 | map(select(length >= 4 and (IN("Code", "Services", "Company", "Inc.") | not))) | unique),
       event: (if $o == null then "tool added" elif $n == null then "tool archived" else null end),
       tool_level: (if $o == null or $n == null then [] else
-        [ (if ($o.vendor.name // null) != ($n.vendor.name // null) then "vendor \($o.vendor.name) → \($n.vendor.name)" else empty end),
+        [ (if $o.name != $n.name then "tool renamed \($o.name) → \($n.name)" else empty end),
+          (if ($o.vendor.name // null) != ($n.vendor.name // null) then "vendor \($o.vendor.name) → \($n.vendor.name)" else empty end),
           (if ($o.platform // null) != ($n.platform // null) then "platform info changed" else empty end) ] end),
       current: [($n.plans // [])[] | .name],
       removed: [$op | to_entries[] | select($np[.key] == null) | .value.name],
@@ -73,7 +76,7 @@ jq -rn --argjson ch "$changes" --rawfile obs data/observations.html \
       (if (.prices | length) > 0 then "price \(.prices | join(", "))" else empty end),
       (if (.notes | length) > 0 then "notes changed: \(.notes | join(", "))" else empty end)
     ] | join("; ");
-  def flags($t): . as $c
+  def plan_flags($t): . as $c
     | ([.removed[], .renamed[].from] | unique)[] as $nm
     | select(($c.current | index($nm)) == null)
     # Blank out current plan names that contain the old one (Ultra -> Ultra Max)
@@ -82,6 +85,12 @@ jq -rn --argjson ch "$changes" --rawfile obs data/observations.html \
         ($t; gsub($l | lit; " "))) as $t2
     | select($t2 | test("(^|[^A-Za-z0-9])" + ($nm | lit) + "($|[^A-Za-z0-9+])"))
     | "⚠ names \"\($nm)\" — no longer a \($c.tool) plan";
+  # Blank out the new name first in case it contains the old one (X -> X Pro).
+  def tool_flag($t): . as $c
+    | select($c.old_name != null)
+    | select($t | gsub($c.tool | lit; " ") | test("(^|[^A-Za-z0-9])" + ($c.old_name | lit) + "($|[^A-Za-z0-9])"))
+    | "⚠ names \"\($c.old_name)\" — tool renamed \($c.tool)";
+  def flags($t): plan_flags($t), tool_flag($t);
 
   [$obs | scan("<li>(.*?)</li>"; "s")[0] | gsub("<[^>]*>"; "") | gsub("\\s+"; " ") | ltrimstr(" ")] as $bullets
   | [$bullets | to_entries[] | (.key + 1) as $i | .value as $t
@@ -91,7 +100,7 @@ jq -rn --argjson ch "$changes" --rawfile obs data/observations.html \
     else
       "# Observation review brief",
       "",
-      "Data changes since the last market update (\($base), \($date)), per observation bullet that mentions the tool. ⚠ = the bullet names a plan that no longer exists for that tool.",
+      "Data changes since the last market update (\($base), \($date)), per observation bullet that mentions the tool. ⚠ = the bullet names a plan or tool name that no longer exists.",
       ( $rows[] | select(.hits | length > 0) | .text as $t |
         "", "## Bullet \(.i): \($t | .[0:90])…",
         (.hits[] | flags($t) | "- \(.)"),
