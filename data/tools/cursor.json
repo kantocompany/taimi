@@ -1,11 +1,11 @@
 {
   "slug": "cursor",
-  "name": "Cursor",
+  "name": "Grok Build",
   "vendor": {
-    "name": "Anysphere",
+    "name": "SpaceX Super Intelligence",
     "hq_country": "US",
     "eu_based": false,
-    "pricing_url": "https://cursor.com/pricing"
+    "pricing_url": "https://grok.com/pricing"
   },
   "plans": [
     {

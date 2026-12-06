@@ -1,10 +1,19 @@
 {
   "meta": {
-    "version": "2026-11-22",
-    "updated_at": "2026-11-22T07:52:12Z",
+    "version": "2026-12-06",
+    "updated_at": "2026-12-06T00:00:00Z",
     "source": "https://taimi.market"
   },
   "changes": [
+    {
+      "date": "2026-12-06",
+      "tool": "cursor",
+      "type": "feature",
+      "description": "Cursor renamed Grok Build by SpaceX (2026-11-30); the Cursor desktop app becomes the Grok Build desktop app. Pricing moved to grok.com/pricing, sold by SpaceX Super Intelligence (vendor was Anysphere).",
+      "details": {
+        "source": "https://grok.com/news/cursor-is-now-grok-build"
+      }
+    },
     {
       "date": "2026-11-22",
       "tool": "kiro",
