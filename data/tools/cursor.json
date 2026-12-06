@@ -23,7 +23,7 @@
         "notes": "Limited Agent requests, limited Chat requests, limited Tab completions, access to Composer"
       },
       "overage": null,
-      "_last_seen_on_page": "2026-12-03",
+      "_last_seen_on_page": "2026-12-06",
       "platform_plan": true
     },
     {
@@ -38,7 +38,7 @@
       "includes": {
         "premium_requests": null,
         "tokens_included": null,
-        "notes": "50x Plus usage, everything in Super, highest usage limits, earliest access to new features, priority access at peak times, ad-free scrolling on most surfaces"
+        "notes": "50x Plus usage, everything in Super, highest usage limits, earliest access to new features, priority access at peak times, team of experts for the hardest questions, ad-free scrolling on most surfaces"
       },
       "overage": {
         "notes": "Third-party models in Grok Build billed separately",
@@ -48,7 +48,7 @@
         "output_per_million": null,
         "price_per_unit": null
       },
-      "_last_seen_on_page": "2026-12-03",
+      "_last_seen_on_page": "2026-12-06",
       "platform_plan": true
     },
     {
@@ -62,7 +62,7 @@
         "notes": "Pooled usage, invoice/PO billing, SCIM seat management, AI code tracking API, audit logs, service accounts, auto-run/browser/network controls, repository/model/MCP access controls, access/network/audit controls for Grok Bot, priority support, account management, Bugbot on custom plan"
       },
       "overage": null,
-      "_last_seen_on_page": "2026-12-03"
+      "_last_seen_on_page": "2026-12-06"
     },
     {
       "id": "cursor-plus",
@@ -80,7 +80,7 @@
       },
       "overage": null,
       "platform_plan": true,
-      "_last_seen_on_page": "2026-12-03"
+      "_last_seen_on_page": "2026-12-06"
     },
     {
       "id": "cursor-premium",
@@ -105,7 +105,7 @@
         "price_per_unit": null
       },
       "platform_plan": true,
-      "_last_seen_on_page": "2026-12-03"
+      "_last_seen_on_page": "2026-12-06"
     },
     {
       "id": "cursor-super",
@@ -130,7 +130,7 @@
         "price_per_unit": null
       },
       "platform_plan": true,
-      "_last_seen_on_page": "2026-12-03"
+      "_last_seen_on_page": "2026-12-06"
     },
     {
       "id": "cursor-teams",

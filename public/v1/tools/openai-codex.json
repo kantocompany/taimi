@@ -78,7 +78,7 @@
         "includes": {
           "premium_requests": null,
           "tokens_included": null,
-          "notes": "Standard seat; annual billing: $20/user/mo; minimum 2 seats (Standard or Premium); desktop and mobile access; larger VMs for faster tasks; same usage limits as Plus; secure workspace; SAML SSO; MFA; no training on business data by default; credit flexibility; limited-time: up to $500 credits for new Codex teams (no published end date); sign up by 2026-12-07 for 2x included usage and fast mode through 2026-12-31"
+          "notes": "Standard seat; annual billing: $20/user/mo; from 1 paid seat (Standard or Premium); desktop and mobile access; larger VMs for faster tasks; same usage limits as Plus; secure workspace; SAML SSO; MFA; no training on business data by default; credit flexibility; limited-time: up to $500 credits for new Codex teams (no published end date); sign up by 2026-12-07 for 2x included usage and fast mode through 2026-12-31"
         },
         "overage": null
       },
@@ -192,7 +192,7 @@
         "includes": {
           "premium_requests": null,
           "tokens_included": null,
-          "notes": "Premium seat; annual billing: $100/user/mo; minimum 2 seats (Standard or Premium); higher Work and Codex usage than Standard; no five-hour usage limit; sign up by 2026-12-07 for 2x included usage and fast mode through 2026-12-31"
+          "notes": "Premium seat; annual billing: $100/user/mo; from 1 paid seat (Standard or Premium); higher Work and Codex usage than Standard; no five-hour usage limit; sign up by 2026-12-07 for 2x included usage and fast mode through 2026-12-31"
         },
         "overage": null
       }

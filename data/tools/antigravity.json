@@ -24,7 +24,7 @@
         "notes": "Baseline agent quota refreshed weekly; unlimited Tab completions; unlimited Command requests; parallel background agents, subagents, browser use, scheduled tasks; app, CLI, IDE Extensions, Python SDK; Gemini 4 Hydrogen"
       },
       "overage": null,
-      "_last_seen_on_page": "2026-12-03"
+      "_last_seen_on_page": "2026-12-06"
     },
     {
       "id": "antigravity-pro",
@@ -48,7 +48,7 @@
         "input_per_million": null,
         "output_per_million": null
       },
-      "_last_seen_on_page": "2026-12-03"
+      "_last_seen_on_page": "2026-12-06"
     },
     {
       "id": "antigravity-ultra",
@@ -72,7 +72,7 @@
         "input_per_million": null,
         "output_per_million": null
       },
-      "_last_seen_on_page": "2026-12-03"
+      "_last_seen_on_page": "2026-12-06"
     },
     {
       "id": "antigravity-enterprise",
@@ -85,7 +85,7 @@
         "notes": "Consumption-based API pricing via Google Cloud; Standard/Plus plans starting at $30/seat/mo, pay-as-you-go has $0 seat fee; first-party Gemini models draw from pooled seat credits ($10/mo Standard, $15/mo Plus) or pay-as-you-go; Claude Sonnet 5.5 & Opus 5.5 require administrator opt-in, billed by token consumption; spend caps across API and subscription plans; centralized admin controls with eligible subscription plans; Google Cloud Project integration; access under Google Cloud Terms of Service; Antigravity 2.0 and CLI via Gemini Enterprise Agent Platform; IDE extensions; included in select Gemini Enterprise app subscriptions; Orchestrator fixed to Gemini 4 Carbon (planner) with Gemini 4 Hydrogen (executor); rolling out to select customers (2026-08-05)"
       },
       "overage": null,
-      "_last_seen_on_page": "2026-12-03",
+      "_last_seen_on_page": "2026-12-06",
       "platform_plan": true
     },
     {
@@ -110,7 +110,7 @@
         "input_per_million": null,
         "output_per_million": null
       },
-      "_last_seen_on_page": "2026-12-03"
+      "_last_seen_on_page": "2026-12-06"
     }
   ],
   "capabilities": {
