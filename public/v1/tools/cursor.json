@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "2026-12-06",
-    "updated_at": "2026-12-06T00:00:00Z",
+    "version": "2026-12-10",
+    "updated_at": "2026-12-10T00:00:00Z",
     "currency": "USD",
     "schema_version": "1.2",
     "source": "https://taimi.market",
@@ -68,7 +68,7 @@
         "includes": {
           "premium_requests": null,
           "tokens_included": null,
-          "notes": "Pooled usage, invoice/PO billing, SCIM seat management, AI code tracking API, audit logs, service accounts, auto-run/browser/network controls, repository/model/MCP access controls, access/network/audit controls for Grok Bot, priority support, account management, Bugbot on custom plan"
+          "notes": "Pooled usage, invoice/PO billing, SCIM seat management, AI code tracking API, audit logs, service accounts, auto-run/browser/network controls, repository/model/MCP access controls, access/network/audit controls for Grok Bot, priority support, account management, Bugbot on custom plan, custom rate limits, SSO, data residency, volume pricing"
         },
         "overage": null
       },
@@ -101,7 +101,7 @@
         "includes": {
           "premium_requests": null,
           "tokens_included": null,
-          "notes": "4x Plus usage, everything in Plus, latest Grok models, cloud agents & automations, code hosting & AI code reviews, third-party models at API list price, Grok Bot, faster Chat responses, AI image/video generation, ad-free scrolling on most surfaces, preferred @handle, higher reply boost"
+          "notes": "4x Plus usage, everything in Plus, latest Grok models, cloud agents & automations, code & app hosting, AI code review, third-party models at API list price, Grok Bot, faster Chat responses, AI image/video generation, fewer ads on most surfaces, preferred @handle, higher reply boost"
         },
         "overage": {
           "notes": "Third-party models in Grok Build billed separately",

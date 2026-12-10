@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "2026-12-06",
-    "updated_at": "2026-12-06T00:00:00Z",
+    "version": "2026-12-10",
+    "updated_at": "2026-12-10T00:00:00Z",
     "currency": "USD",
     "schema_version": "1.2",
     "source": "https://taimi.market",
@@ -61,7 +61,7 @@
         "includes": {
           "premium_requests": null,
           "tokens_included": null,
-          "notes": "ChatGPT Pro 100 subscription; GPT-6.1 Sol and GPT-6 Luna (same as Plus); priority processing; monthly API credits (amount varies by tier)"
+          "notes": "ChatGPT Pro 100 subscription; GPT-6.1 Sol and GPT-6 Luna (same as Plus); priority processing; no five-hour usage limit; monthly API credits (amount varies by tier)"
         },
         "overage": null
       },
@@ -158,7 +158,7 @@
         "includes": {
           "premium_requests": null,
           "tokens_included": null,
-          "notes": "ChatGPT Pro 200 subscription; GPT-6.1 Sol and GPT-6 Luna (same as Plus); priority processing; Ultrafast for GPT-6.2 Sol in Codex only; unlimited ChatGPT Voice; monthly API credits (amount varies by tier)"
+          "notes": "ChatGPT Pro 200 subscription; GPT-6.1 Sol and GPT-6 Luna (same as Plus); priority processing; no five-hour usage limit; Ultrafast for GPT-6.2 Sol in Codex only; unlimited ChatGPT Voice; monthly API credits (amount varies by tier)"
         },
         "overage": null
       },
@@ -175,7 +175,7 @@
         "includes": {
           "premium_requests": null,
           "tokens_included": null,
-          "notes": "ChatGPT Pro 500 subscription; everything in Plus; GPT-6 Astra and GPT-6.1 Sol Ultrafast (Pro 500 only); monthly API credits (amount varies by tier)"
+          "notes": "ChatGPT Pro 500 subscription; everything in Plus; no five-hour usage limit; GPT-6 Astra and GPT-6.1 Sol Ultrafast (Pro 500 only); monthly API credits (amount varies by tier)"
         },
         "overage": null
       },
