@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "2026-12-10",
-    "updated_at": "2026-12-10T00:00:00Z",
+    "version": "2026-12-13",
+    "updated_at": "2026-12-13T00:00:00Z",
     "currency": "USD",
     "schema_version": "1.2",
     "source": "https://taimi.market",
@@ -1440,7 +1440,7 @@
           "includes": {
             "premium_requests": null,
             "tokens_included": null,
-            "notes": "ChatGPT Plus subscription; GPT-6.2 Astra, GPT-6.2 Sol, GPT-6.1 Sol, GPT-6.1 Terra, GPT-6 Luna, GPT-6 Astra, GPT-5.6 Sol/Terra/Luna, GPT-5.4, GPT-5.4 mini; web, CLI, IDE extension, iOS; cloud integrations: code review, Slack; flexible credit purchases; GPT-5.5 retired 2026-10-14 from ChatGPT sign-in"
+            "notes": "ChatGPT Plus subscription; GPT-6.3 Astra, GPT-6.2 Astra, GPT-6.2 Sol, GPT-6.1 Sol, GPT-6.1 Terra, GPT-6 Luna, GPT-6 Astra, GPT-5.6 Sol/Terra/Luna, GPT-5.4, GPT-5.4 mini; web, CLI, IDE extension, iOS; cloud integrations: code review, Slack; flexible credit purchases; GPT-5.5 retired 2026-10-14 from ChatGPT sign-in"
           },
           "overage": null
         },
@@ -1668,7 +1668,7 @@
           "includes": {
             "premium_requests": null,
             "tokens_included": null,
-            "notes": "Custom pricing, dedicated support, SSO/SAML, SCIM, audit logs, single-tenant environments, custom seat limits, static outbound IPs"
+            "notes": "Custom pricing, dedicated support, SSO/SAML, SCIM, audit logs, single-tenant environments, custom seat limits, static outbound IPs, Bring Your Own Cloud option"
           },
           "overage": null
         }

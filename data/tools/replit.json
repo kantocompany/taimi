@@ -31,7 +31,7 @@
         "input_per_million": null,
         "output_per_million": null
       },
-      "_last_seen_on_page": "2026-12-10"
+      "_last_seen_on_page": "2026-12-13"
     },
     {
       "id": "replit-pro",
@@ -55,7 +55,7 @@
         "input_per_million": null,
         "output_per_million": null
       },
-      "_last_seen_on_page": "2026-12-10"
+      "_last_seen_on_page": "2026-12-13"
     },
     {
       "id": "replit-enterprise",
@@ -65,10 +65,10 @@
       "includes": {
         "premium_requests": null,
         "tokens_included": null,
-        "notes": "Custom pricing, dedicated support, SSO/SAML, SCIM, audit logs, single-tenant environments, custom seat limits, static outbound IPs"
+        "notes": "Custom pricing, dedicated support, SSO/SAML, SCIM, audit logs, single-tenant environments, custom seat limits, static outbound IPs, Bring Your Own Cloud option"
       },
       "overage": null,
-      "_last_seen_on_page": "2026-12-10"
+      "_last_seen_on_page": "2026-12-13"
     }
   ],
   "capabilities": {
