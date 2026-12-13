@@ -116,6 +116,8 @@ jobs:
           if [[ "$has_changes" == "true" ]]; then
             echo "changes=$(echo "$result" | jq -c '{changes, new_plans: [(.new_plans // [])[] | .id]}')" >> "$GITHUB_OUTPUT"
             echo "source_url=$(echo "$result" | jq -r '.source_url')" >> "$GITHUB_OUTPUT"
+            # The validator cannot read data/ and a slug outlives a rename in place: pass the name.
+            echo "tool_name=$(jq -r --arg s '${{ matrix.tool }}' '.name // $s' data/tools/${{ matrix.tool }}.json)" >> "$GITHUB_OUTPUT"
             echo "::notice::${{ matrix.tool }}: changes detected (structural=$has_structural)"
             echo "$result" | jq -r '.changes[] | "  \(.category) \(.field): \(.old) → \(.new)"'
             echo "$result" | jq -r '.warnings[]? | "  ⚠️ \(.type): \(.plan_id) — \(.message)"'
@@ -133,7 +135,7 @@ jobs:
           anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
           show_full_output: true
           prompt: |
-            Review verification for ${{ matrix.tool }}.
+            Review verification for ${{ steps.diff.outputs.tool_name }} (slug: ${{ matrix.tool }}). The slug can be a former product name kept across a rename; judge the page as ${{ steps.diff.outputs.tool_name }}'s.
 
             A research agent proposes these changes:
             ${{ steps.diff.outputs.changes }}

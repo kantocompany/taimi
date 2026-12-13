@@ -115,6 +115,8 @@ jobs:
           if [[ "$has_changes" == "true" ]]; then
             echo "changes=$(echo "$result" | jq -c '.changes')" >> "$GITHUB_OUTPUT"
             echo "source_url=$(echo "$result" | jq -r '.source_url')" >> "$GITHUB_OUTPUT"
+            # The validator cannot read data/ and a slug outlives a rename in place: pass the name.
+            echo "tool_name=$(jq -r --arg s '${{ matrix.tool }}' '.name // $s' data/tools/${{ matrix.tool }}.json)" >> "$GITHUB_OUTPUT"
             echo "::notice::${{ matrix.tool }}: price changes detected"
             echo "$result" | jq -r '.changes[] | "  \(.plan_id) \(.field): \(.old) → \(.new)"'
           else
@@ -132,7 +134,7 @@ jobs:
           anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
           show_full_output: true
           prompt: |
-            Price verification for ${{ matrix.tool }}.
+            Price verification for ${{ steps.diff.outputs.tool_name }} (slug: ${{ matrix.tool }}). The slug can be a former product name kept across a rename; judge the page as ${{ steps.diff.outputs.tool_name }}'s.
 
             A research agent reports these price changes:
             ${{ steps.diff.outputs.changes }}

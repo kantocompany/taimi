@@ -119,9 +119,14 @@ run_pipeline() {
   source_url=$(echo "$diff_result" | jq -r '.source_url // "unknown"')
   local changes_summary
   changes_summary=$(echo "$diff_result" | jq -c '.changes')
+  # The validator cannot read data/, and a slug outlives a rename in place
+  # (cursor → Grok Build): name the tool, or it judges the page as the wrong
+  # vendor's (2026-12-13).
+  local tool_name
+  tool_name=$(jq -r --arg s "$slug" '.name // $s' "data/tools/${slug}.json" 2>/dev/null || echo "$slug")
 
   local vprompt=$(cat <<PROMPT
-Price verification for $slug.
+Price verification for $tool_name (slug: $slug). The slug can be a former product name kept across a rename; judge the page as $tool_name's.
 
 A research agent reports these price changes:
 $changes_summary
@@ -214,10 +219,12 @@ run_pipeline_quiet() {
   fi
 
   # Phase 3: Validate
-  local source_url changes_summary
+  local source_url changes_summary tool_name
   source_url=$(echo "$diff_result" | jq -r '.source_url // "unknown"')
   changes_summary=$(echo "$diff_result" | jq -c '.changes')
-  local vprompt="Price verification for $slug. Changes: $changes_summary. Source: $source_url. Fetch the source URL, verify each change. If a direct fetch of the source URL returns partial or script-only content, retry it once through the rendering proxy (prepend https://r.jina.ai/ to the URL) before concluding any claim is absent. Verify ONLY the listed changes — do not check or report other fields. Special rule: 'removed/unavailable/deprecated' claims need a quoted exclusion from the page; drops of dated/temporal claims from existing notes need a quoted state-reversal from the page; drops of UPPERCASE_PREFIX: operator markers (UNVERIFIED_OVERAGE:, UNVERIFIED:) need quoted evidence the underlying gap is resolved; absence-of-listing alone → confirmed: false. Write verdict to validated/${slug}.json with schema: {slug, changes: [{plan_id, field, old, new, confirmed: bool, evidence}]}"
+  # Name the tool: see run_pipeline.
+  tool_name=$(jq -r --arg s "$slug" '.name // $s' "data/tools/${slug}.json" 2>/dev/null || echo "$slug")
+  local vprompt="Price verification for $tool_name (slug: $slug). The slug can be a former product name kept across a rename; judge the page as $tool_name's. Changes: $changes_summary. Source: $source_url. Fetch the source URL, verify each change. If a direct fetch of the source URL returns partial or script-only content, retry it once through the rendering proxy (prepend https://r.jina.ai/ to the URL) before concluding any claim is absent. Verify ONLY the listed changes — do not check or report other fields. Special rule: 'removed/unavailable/deprecated' claims need a quoted exclusion from the page; drops of dated/temporal claims from existing notes need a quoted state-reversal from the page; drops of UPPERCASE_PREFIX: operator markers (UNVERIFIED_OVERAGE:, UNVERIFIED:) need quoted evidence the underlying gap is resolved; absence-of-listing alone → confirmed: false. Write verdict to validated/${slug}.json with schema: {slug, changes: [{plan_id, field, old, new, confirmed: bool, evidence}]}"
   local vattempt
   for vattempt in 1 2; do
     claude -p "$vprompt" \

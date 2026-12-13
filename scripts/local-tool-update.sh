@@ -126,12 +126,16 @@ run_pipeline() {
   echo "  [$slug] Phase 3: Validate"
   local validate_logfile="logs/${slug}-tool-validate.log"
   local validated_arg=""
-  local source_url changes_summary
+  local source_url changes_summary tool_name
   source_url=$(echo "$diff_result" | jq -r '.source_url // "unknown"')
   changes_summary=$(echo "$diff_result" | jq -c '{changes, new_plans: [(.new_plans // [])[] | .id]}')
+  # The validator cannot read data/, and a slug outlives a rename in place
+  # (cursor → Grok Build): name the tool, or it judges the page as the wrong
+  # vendor's (2026-12-13).
+  tool_name=$(jq -r --arg s "$slug" '.name // $s' "data/tools/${slug}.json" 2>/dev/null || echo "$slug")
 
   local vprompt=$(cat <<PROMPT
-Review verification for $slug.
+Review verification for $tool_name (slug: $slug). The slug can be a former product name kept across a rename; judge the page as $tool_name's.
 
 A research agent proposes these changes:
 $changes_summary
@@ -253,10 +257,12 @@ run_pipeline_quiet() {
 
   # Phase 3: Validate
   local validated_arg=""
-  local source_url changes_summary
+  local source_url changes_summary tool_name
   source_url=$(echo "$diff_result" | jq -r '.source_url // "unknown"')
   changes_summary=$(echo "$diff_result" | jq -c '{changes, new_plans: [(.new_plans // [])[] | .id]}')
-  local vprompt="Review verification for $slug. Changes: $changes_summary. Source: $source_url. Fetch the source URL, verify each change. If a direct fetch of the source URL returns partial or script-only content, retry it once through the rendering proxy (prepend https://r.jina.ai/ to the URL) before concluding any claim is absent. Verify ONLY the listed changes — do not check or report other fields. Special rule: 'removed/unavailable/deprecated' claims need a quoted exclusion from the page; drops of dated/temporal claims from existing notes need a quoted state-reversal from the page; drops of UPPERCASE_PREFIX: operator markers (UNVERIFIED_OVERAGE:, UNVERIFIED:) need quoted evidence the underlying gap is resolved; absence-of-listing alone → confirmed: false. Exception for dated dollar citations from this tool's page: confirmed: true when cited rate cannot be reproduced on today's page. Card rule: a feature added to a plan's notes must be confirmable from that plan's own card/section on the page; found only in a comparison table or another plan's card → confirmed: false. New-plan rule: new plan IDs need a quoted tier header, pricing card, or named tier row from the page; feature mentions don't count → confirmed: false. Plan-boundary rule: a new plan ID whose evidence describes it as a discount on an existing tier (e.g., 'Pro for \$5.99/month', 'students get Pro for \$X', any '<existing-plan> for \$Y' wording) is an eligibility discount on that tier, not a separate plan → confirmed: false for plan_id and every sub-field. For new plan IDs, confirm they exist on the page. Write verdict to validated/${slug}.json with schema: {slug, changes: [{plan_id?, field, old, new, confirmed: bool, evidence}]}. Copy plan_id verbatim from input change when present; omit when input change has no plan_id (vendor/platform/capabilities/verification_override). For new plans use field=plan_id."
+  # Name the tool: see run_pipeline.
+  tool_name=$(jq -r --arg s "$slug" '.name // $s' "data/tools/${slug}.json" 2>/dev/null || echo "$slug")
+  local vprompt="Review verification for $tool_name (slug: $slug). The slug can be a former product name kept across a rename; judge the page as $tool_name's. Changes: $changes_summary. Source: $source_url. Fetch the source URL, verify each change. If a direct fetch of the source URL returns partial or script-only content, retry it once through the rendering proxy (prepend https://r.jina.ai/ to the URL) before concluding any claim is absent. Verify ONLY the listed changes — do not check or report other fields. Special rule: 'removed/unavailable/deprecated' claims need a quoted exclusion from the page; drops of dated/temporal claims from existing notes need a quoted state-reversal from the page; drops of UPPERCASE_PREFIX: operator markers (UNVERIFIED_OVERAGE:, UNVERIFIED:) need quoted evidence the underlying gap is resolved; absence-of-listing alone → confirmed: false. Exception for dated dollar citations from this tool's page: confirmed: true when cited rate cannot be reproduced on today's page. Card rule: a feature added to a plan's notes must be confirmable from that plan's own card/section on the page; found only in a comparison table or another plan's card → confirmed: false. New-plan rule: new plan IDs need a quoted tier header, pricing card, or named tier row from the page; feature mentions don't count → confirmed: false. Plan-boundary rule: a new plan ID whose evidence describes it as a discount on an existing tier (e.g., 'Pro for \$5.99/month', 'students get Pro for \$X', any '<existing-plan> for \$Y' wording) is an eligibility discount on that tier, not a separate plan → confirmed: false for plan_id and every sub-field. For new plan IDs, confirm they exist on the page. Write verdict to validated/${slug}.json with schema: {slug, changes: [{plan_id?, field, old, new, confirmed: bool, evidence}]}. Copy plan_id verbatim from input change when present; omit when input change has no plan_id (vendor/platform/capabilities/verification_override). For new plans use field=plan_id."
   local vattempt
   for vattempt in 1 2; do
     claude -p "$vprompt" \
