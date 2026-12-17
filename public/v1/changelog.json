@@ -1,10 +1,19 @@
 {
   "meta": {
     "version": "2026-12-17",
-    "updated_at": "2026-12-17T05:33:28Z",
+    "updated_at": "2026-12-17T15:18:51Z",
     "source": "https://taimi.market"
   },
   "changes": [
+    {
+      "date": "2026-12-17",
+      "tool": "antigravity",
+      "type": "pricing_change",
+      "description": "plans[antigravity-team-standard].base_price.amount: added 25; plans[antigravity-team-premium].base_price.amount: added 125",
+      "details": {
+        "source": "https://antigravity.google/pricing"
+      }
+    },
     {
       "date": "2026-12-17",
       "tool": "antigravity",

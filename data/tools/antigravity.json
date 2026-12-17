@@ -117,7 +117,7 @@
       "name": "Gemini Team Standard",
       "category": "team",
       "base_price": {
-        "amount": null,
+        "amount": 25,
         "period": "monthly",
         "per": "user"
       },
@@ -135,7 +135,7 @@
       "name": "Gemini Team Premium",
       "category": "team",
       "base_price": {
-        "amount": null,
+        "amount": 125,
         "period": "monthly",
         "per": "user"
       },
