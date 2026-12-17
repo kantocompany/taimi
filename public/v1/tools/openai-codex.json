@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "2026-12-13",
-    "updated_at": "2026-12-13T00:00:00Z",
+    "version": "2026-12-17",
+    "updated_at": "2026-12-17T00:00:00Z",
     "currency": "USD",
     "schema_version": "1.2",
     "source": "https://taimi.market",
@@ -158,7 +158,7 @@
         "includes": {
           "premium_requests": null,
           "tokens_included": null,
-          "notes": "ChatGPT Pro 200 subscription; GPT-6.1 Sol and GPT-6 Luna (same as Plus); priority processing; no five-hour usage limit; Ultrafast for GPT-6.2 Sol in Codex only; unlimited ChatGPT Voice; monthly API credits (amount varies by tier)"
+          "notes": "ChatGPT Pro 200 subscription; GPT-6.1 Sol and GPT-6 Luna (same as Plus); priority processing; no five-hour usage limit; Ultrafast for GPT-6.2 Sol in Codex only; monthly API credits (amount varies by tier)"
         },
         "overage": null
       },

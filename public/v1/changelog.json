@@ -1,10 +1,19 @@
 {
   "meta": {
-    "version": "2026-12-06",
-    "updated_at": "2026-12-06T00:00:00Z",
+    "version": "2026-12-17",
+    "updated_at": "2026-12-17T05:33:28Z",
     "source": "https://taimi.market"
   },
   "changes": [
+    {
+      "date": "2026-12-17",
+      "tool": "antigravity",
+      "type": "pricing_change",
+      "description": "plans[antigravity-enterprise].name: Business plan → Gemini Enterprise; plan added: antigravity-team-standard (Gemini Team Standard); plan added: antigravity-team-premium (Gemini Team Premium); plan added: antigravity-payg (Pay as you go)",
+      "details": {
+        "source": "https://antigravity.google/pricing"
+      }
+    },
     {
       "date": "2026-12-06",
       "tool": "cursor",
