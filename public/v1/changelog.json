@@ -1,10 +1,19 @@
 {
   "meta": {
-    "version": "2026-12-17",
-    "updated_at": "2026-12-17T15:18:51Z",
+    "version": "2026-12-20",
+    "updated_at": "2026-12-20T08:02:35Z",
     "source": "https://taimi.market"
   },
   "changes": [
+    {
+      "date": "2026-12-20",
+      "tool": "augment-code",
+      "type": "pricing_change",
+      "description": "vendor.name: Augment Code → Harness / Augment Code",
+      "details": {
+        "source": "https://www.augmentcode.com/pricing"
+      }
+    },
     {
       "date": "2026-12-17",
       "tool": "antigravity",

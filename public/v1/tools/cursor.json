@@ -152,7 +152,7 @@
           "notes": "Starting price per seat, higher seat tiers available"
         },
         "overage": {
-          "notes": "Third-party models in Cursor billed separately by usage",
+          "notes": "Third-party models in Grok Build are billed separately",
           "unit": null,
           "mechanism": "unverified",
           "input_per_million": null,

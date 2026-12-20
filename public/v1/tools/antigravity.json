@@ -31,7 +31,7 @@
         "includes": {
           "premium_requests": null,
           "tokens_included": null,
-          "notes": "Baseline agent quota refreshed weekly; unlimited Tab completions; unlimited Command requests; parallel background agents, subagents, browser use, scheduled tasks; app, CLI, IDE Extensions, Python SDK; Gemini 4 Hydrogen"
+          "notes": "Baseline agent quota refreshed weekly; unlimited Tab completions; unlimited Command requests; parallel background agents, subagents, browser use, scheduled tasks; app, CLI, IDE Extensions, Python SDK; Gemini Helium, Gemini 4 Hydrogen"
         },
         "overage": null
       },
@@ -47,7 +47,7 @@
         "includes": {
           "premium_requests": null,
           "tokens_included": null,
-          "notes": "Generous agent quota refreshed every 5 hours and higher weekly limits than Individual; optional AI credit overages above baseline quota; /boost deep reasoning, multi-agent teamwork, Remote Control; Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, Orchestrator; Gemini 4 Neon, Gemini 4 Carbon and Orchestrator on paid plans or eligible premium-device trials; Claude Sonnet 5.5 & Opus 5.5 on non-trial subscriptions only"
+          "notes": "Generous agent quota refreshed every 5 hours and higher weekly limits than Individual; optional AI credit overages above baseline quota; /boost deep reasoning, multi-agent teamwork, Remote Control; Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium, Gemini 4 Hydrogen, Orchestrator; Gemini 4 Neon, Gemini 4 Carbon and Orchestrator on paid plans or eligible premium-device trials; Claude Sonnet 5.5 & Opus 5.5 on non-trial subscriptions only"
         },
         "overage": {
           "unit": null,
@@ -70,7 +70,7 @@
         "includes": {
           "premium_requests": null,
           "tokens_included": null,
-          "notes": "Ultra 5x tier: 5x usage limits vs Google AI Pro; highest agent quota refreshed every 5 hours and maximum weekly limits; flexible AI credit pool; Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, Orchestrator; full access to third-party partner models (Claude Sonnet 5.5 & Opus 5.5)"
+          "notes": "Ultra 5x tier: 5x usage limits vs Google AI Pro; highest agent quota refreshed every 5 hours and maximum weekly limits; flexible AI credit pool; Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium, Gemini 4 Hydrogen, Orchestrator; full access to third-party partner models (Claude Sonnet 5.5 & Opus 5.5)"
         },
         "overage": {
           "unit": null,
@@ -106,7 +106,7 @@
         "includes": {
           "premium_requests": null,
           "tokens_included": null,
-          "notes": "Ultra 20x tier: 20x usage limits vs Google AI Pro; highest rate limits to agent model in Antigravity; flexible AI credit pool; Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, Orchestrator; full access to third-party partner models (Claude Sonnet 5.5 & Opus 5.5)"
+          "notes": "Ultra 20x tier: 20x usage limits vs Google AI Pro; highest rate limits to agent model in Antigravity; flexible AI credit pool; Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium, Gemini 4 Hydrogen, Orchestrator; full access to third-party partner models (Claude Sonnet 5.5 & Opus 5.5)"
         },
         "overage": {
           "unit": null,
@@ -129,7 +129,7 @@
         "includes": {
           "premium_requests": null,
           "tokens_included": null,
-          "notes": "Annual billing: $20/mo; per-user usage limits; centralized admin controls; company data not used for AI model training by default; up to 200 seats; Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, Orchestrator; Claude Sonnet 5.5 & Opus 5.5 off by default, pay-as-you-go with prepaid credits when enabled by administrator, unavailable during trials; requires Workspace admin enablement; rolling out"
+          "notes": "Annual billing: $20/mo; per-user usage limits; centralized admin controls; company data not used for AI model training by default; up to 200 seats; Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium, Gemini 4 Hydrogen, Orchestrator; Claude Sonnet 5.5 & Opus 5.5 off by default, pay-as-you-go with prepaid credits when enabled by administrator, unavailable during trials; requires Workspace admin enablement; rolling out"
         },
         "overage": null,
         "platform_plan": true
@@ -146,7 +146,7 @@
         "includes": {
           "premium_requests": null,
           "tokens_included": null,
-          "notes": "Annual billing: $100/mo; 5x more usage than Gemini Team Standard; per-user usage limits; centralized admin controls; company data not used for AI model training by default; up to 200 seats; Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, Orchestrator; Claude Sonnet 5.5 & Opus 5.5 off by default, pay-as-you-go with prepaid credits when enabled by administrator, unavailable during trials; requires Workspace admin enablement; rolling out"
+          "notes": "Annual billing: $100/mo; 5x more usage than Gemini Team Standard; per-user usage limits; centralized admin controls; company data not used for AI model training by default; up to 200 seats; Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium, Gemini 4 Hydrogen, Orchestrator; Claude Sonnet 5.5 & Opus 5.5 off by default, pay-as-you-go with prepaid credits when enabled by administrator, unavailable during trials; requires Workspace admin enablement; rolling out"
         },
         "overage": null,
         "platform_plan": true
@@ -163,7 +163,7 @@
         "includes": {
           "premium_requests": null,
           "tokens_included": null,
-          "notes": "Prepaid credits added by administrator with optional auto-reload; requires Workspace account added by admin; no seat license required, no seat caps; centralized admin controls; company data not used for AI model training by default; Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, Orchestrator; Claude Sonnet 5.5 & Opus 5.5 off by default, enabled by administrator, unavailable during trials; rolling out"
+          "notes": "Prepaid credits added by administrator with optional auto-reload; requires Workspace account added by admin; no seat license required, no seat caps; centralized admin controls; company data not used for AI model training by default; Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium, Gemini 4 Hydrogen, Orchestrator; Claude Sonnet 5.5 & Opus 5.5 off by default, enabled by administrator, unavailable during trials; rolling out"
         },
         "overage": {
           "unit": null,

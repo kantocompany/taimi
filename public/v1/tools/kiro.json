@@ -31,7 +31,7 @@
         "includes": {
           "premium_requests": null,
           "tokens_included": null,
-          "notes": "50 credits/mo; open-weight models and Claude Sonnet 4.5 (social login or AWS Builder ID sign-ups only); credits reset monthly, unused credits do not roll over; first upgrade to Pro: rest of month free plus 500 trial credits usable within 12 months; unavailable in AWS GovCloud regions"
+          "notes": "50 credits/mo; open-weight models, Claude Sonnet 4.5 and Claude Haiku 4.5 (social login or AWS Builder ID sign-ups only); credits reset monthly, unused credits do not roll over; first upgrade to Pro: rest of month free plus 500 trial credits usable within 12 months; unavailable in AWS GovCloud regions"
         },
         "overage": null
       },

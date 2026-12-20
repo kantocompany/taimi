@@ -14,7 +14,7 @@
       "slug": "augment-code",
       "name": "Augment Code",
       "vendor": {
-        "name": "Augment Code",
+        "name": "Harness / Augment Code",
         "hq_country": "US",
         "eu_based": false,
         "pricing_url": "https://www.augmentcode.com/pricing"
@@ -536,7 +536,7 @@
           "includes": {
             "premium_requests": null,
             "tokens_included": null,
-            "notes": "VS Code extension, CLI, secure client-side architecture, BYOK, any provider, MCP Marketplace, multi-root workspaces, community support"
+            "notes": "VS Code extension, CLI, secure client-side architecture, BYOK, any provider, MCP Marketplace, multi-root workspaces, community support, Cline joining Replit (announced 2026-12-16): new Cline account sign-ups closed, existing Cline Credits and ClinePass usable until 2027-01-15, open source remains Apache 2.0"
           },
           "overage": {
             "unit": "token",
@@ -555,7 +555,7 @@
           "includes": {
             "premium_requests": null,
             "tokens_included": null,
-            "notes": "JetBrains, SSO/OIDC, SCIM provisioning, SLA, dedicated support, priority support, centralized billing, RBAC, team management, authentication logs, simple config management, advanced config management (coming soon), fine-grained permissioning (coming soon), inference provider restrictions, VPC deployments, OpenTelemetry"
+            "notes": "JetBrains, SSO/OIDC, SCIM provisioning, SLA, dedicated support, priority support, centralized billing, RBAC, team management, authentication logs, simple config management, advanced config management (coming soon), fine-grained permissioning (coming soon), inference provider restrictions, VPC deployments, OpenTelemetry, Cline joining Replit (announced 2026-12-16): enterprise users contacted separately for transition off platform"
           },
           "overage": null
         }
@@ -622,7 +622,7 @@
           "includes": {
             "premium_requests": null,
             "tokens_included": null,
-            "notes": "Devin usage quota + Devin Desktop (formerly Windsurf IDE) quota included; full model availability (OpenAI, Claude, Gemini, SpaceXAI frontier); free SWE-2 in Devin Desktop/CLI through 2026-10-16; leading open source models; Devin Cloud (cloud agents); Slack, Linear, MCP integrations; up to 10 concurrent sessions; use your ChatGPT plan; 1 member"
+            "notes": "Devin usage quota + Devin Desktop (formerly Windsurf IDE) quota included; full model availability (OpenAI, Claude, Gemini, SpaceXAI frontier); free SWE-2 in Devin Desktop/CLI through 2026-10-16; leading open source models; Devin Cloud (cloud agents); Slack, Linear, MCP integrations; up to 10 concurrent sessions; 2 concurrent sessions in Free mode; use your ChatGPT plan; 1 member"
           },
           "overage": {
             "unit": "acu",
@@ -646,7 +646,7 @@
           "includes": {
             "premium_requests": null,
             "tokens_included": null,
-            "notes": "Increased Devin + Devin Desktop (formerly Windsurf IDE) quotas vs Pro; all Pro features; up to 10 concurrent sessions; use your ChatGPT plan; 1 member; Devin Bots"
+            "notes": "Increased Devin + Devin Desktop (formerly Windsurf IDE) quotas vs Pro; all Pro features; up to 10 concurrent sessions; 4 concurrent sessions in Free mode; use your ChatGPT plan; 1 member; Devin Bots"
           },
           "overage": {
             "unit": "acu",
@@ -876,7 +876,7 @@
           "includes": {
             "premium_requests": null,
             "tokens_included": null,
-            "notes": "Baseline agent quota refreshed weekly; unlimited Tab completions; unlimited Command requests; parallel background agents, subagents, browser use, scheduled tasks; app, CLI, IDE Extensions, Python SDK; Gemini 4 Hydrogen"
+            "notes": "Baseline agent quota refreshed weekly; unlimited Tab completions; unlimited Command requests; parallel background agents, subagents, browser use, scheduled tasks; app, CLI, IDE Extensions, Python SDK; Gemini Helium, Gemini 4 Hydrogen"
           },
           "overage": null
         },
@@ -892,7 +892,7 @@
           "includes": {
             "premium_requests": null,
             "tokens_included": null,
-            "notes": "Generous agent quota refreshed every 5 hours and higher weekly limits than Individual; optional AI credit overages above baseline quota; /boost deep reasoning, multi-agent teamwork, Remote Control; Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, Orchestrator; Gemini 4 Neon, Gemini 4 Carbon and Orchestrator on paid plans or eligible premium-device trials; Claude Sonnet 5.5 & Opus 5.5 on non-trial subscriptions only"
+            "notes": "Generous agent quota refreshed every 5 hours and higher weekly limits than Individual; optional AI credit overages above baseline quota; /boost deep reasoning, multi-agent teamwork, Remote Control; Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium, Gemini 4 Hydrogen, Orchestrator; Gemini 4 Neon, Gemini 4 Carbon and Orchestrator on paid plans or eligible premium-device trials; Claude Sonnet 5.5 & Opus 5.5 on non-trial subscriptions only"
           },
           "overage": {
             "unit": null,
@@ -915,7 +915,7 @@
           "includes": {
             "premium_requests": null,
             "tokens_included": null,
-            "notes": "Ultra 5x tier: 5x usage limits vs Google AI Pro; highest agent quota refreshed every 5 hours and maximum weekly limits; flexible AI credit pool; Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, Orchestrator; full access to third-party partner models (Claude Sonnet 5.5 & Opus 5.5)"
+            "notes": "Ultra 5x tier: 5x usage limits vs Google AI Pro; highest agent quota refreshed every 5 hours and maximum weekly limits; flexible AI credit pool; Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium, Gemini 4 Hydrogen, Orchestrator; full access to third-party partner models (Claude Sonnet 5.5 & Opus 5.5)"
           },
           "overage": {
             "unit": null,
@@ -951,7 +951,7 @@
           "includes": {
             "premium_requests": null,
             "tokens_included": null,
-            "notes": "Ultra 20x tier: 20x usage limits vs Google AI Pro; highest rate limits to agent model in Antigravity; flexible AI credit pool; Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, Orchestrator; full access to third-party partner models (Claude Sonnet 5.5 & Opus 5.5)"
+            "notes": "Ultra 20x tier: 20x usage limits vs Google AI Pro; highest rate limits to agent model in Antigravity; flexible AI credit pool; Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium, Gemini 4 Hydrogen, Orchestrator; full access to third-party partner models (Claude Sonnet 5.5 & Opus 5.5)"
           },
           "overage": {
             "unit": null,
@@ -974,7 +974,7 @@
           "includes": {
             "premium_requests": null,
             "tokens_included": null,
-            "notes": "Annual billing: $20/mo; per-user usage limits; centralized admin controls; company data not used for AI model training by default; up to 200 seats; Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, Orchestrator; Claude Sonnet 5.5 & Opus 5.5 off by default, pay-as-you-go with prepaid credits when enabled by administrator, unavailable during trials; requires Workspace admin enablement; rolling out"
+            "notes": "Annual billing: $20/mo; per-user usage limits; centralized admin controls; company data not used for AI model training by default; up to 200 seats; Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium, Gemini 4 Hydrogen, Orchestrator; Claude Sonnet 5.5 & Opus 5.5 off by default, pay-as-you-go with prepaid credits when enabled by administrator, unavailable during trials; requires Workspace admin enablement; rolling out"
           },
           "overage": null,
           "platform_plan": true
@@ -991,7 +991,7 @@
           "includes": {
             "premium_requests": null,
             "tokens_included": null,
-            "notes": "Annual billing: $100/mo; 5x more usage than Gemini Team Standard; per-user usage limits; centralized admin controls; company data not used for AI model training by default; up to 200 seats; Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, Orchestrator; Claude Sonnet 5.5 & Opus 5.5 off by default, pay-as-you-go with prepaid credits when enabled by administrator, unavailable during trials; requires Workspace admin enablement; rolling out"
+            "notes": "Annual billing: $100/mo; 5x more usage than Gemini Team Standard; per-user usage limits; centralized admin controls; company data not used for AI model training by default; up to 200 seats; Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium, Gemini 4 Hydrogen, Orchestrator; Claude Sonnet 5.5 & Opus 5.5 off by default, pay-as-you-go with prepaid credits when enabled by administrator, unavailable during trials; requires Workspace admin enablement; rolling out"
           },
           "overage": null,
           "platform_plan": true
@@ -1008,7 +1008,7 @@
           "includes": {
             "premium_requests": null,
             "tokens_included": null,
-            "notes": "Prepaid credits added by administrator with optional auto-reload; requires Workspace account added by admin; no seat license required, no seat caps; centralized admin controls; company data not used for AI model training by default; Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, Orchestrator; Claude Sonnet 5.5 & Opus 5.5 off by default, enabled by administrator, unavailable during trials; rolling out"
+            "notes": "Prepaid credits added by administrator with optional auto-reload; requires Workspace account added by admin; no seat license required, no seat caps; centralized admin controls; company data not used for AI model training by default; Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium, Gemini 4 Hydrogen, Orchestrator; Claude Sonnet 5.5 & Opus 5.5 off by default, enabled by administrator, unavailable during trials; rolling out"
           },
           "overage": {
             "unit": null,
@@ -1174,7 +1174,7 @@
             "notes": "Starting price per seat, higher seat tiers available"
           },
           "overage": {
-            "notes": "Third-party models in Cursor billed separately by usage",
+            "notes": "Third-party models in Grok Build are billed separately",
             "unit": null,
             "mechanism": "unverified",
             "input_per_million": null,
@@ -1222,7 +1222,7 @@
           "includes": {
             "premium_requests": null,
             "tokens_included": null,
-            "notes": "50 credits/mo; open-weight models and Claude Sonnet 4.5 (social login or AWS Builder ID sign-ups only); credits reset monthly, unused credits do not roll over; first upgrade to Pro: rest of month free plus 500 trial credits usable within 12 months; unavailable in AWS GovCloud regions"
+            "notes": "50 credits/mo; open-weight models, Claude Sonnet 4.5 and Claude Haiku 4.5 (social login or AWS Builder ID sign-ups only); credits reset monthly, unused credits do not roll over; first upgrade to Pro: rest of month free plus 500 trial credits usable within 12 months; unavailable in AWS GovCloud regions"
           },
           "overage": null
         },
