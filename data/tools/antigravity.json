@@ -21,10 +21,10 @@
       "includes": {
         "premium_requests": null,
         "tokens_included": null,
-        "notes": "Baseline agent quota refreshed weekly; unlimited Tab completions; unlimited Command requests; parallel background agents, subagents, browser use, scheduled tasks; app, CLI, IDE Extensions, Python SDK; Gemini Helium, Gemini 4 Hydrogen"
+        "notes": "Baseline agent quota refreshed weekly; unlimited Tab completions; unlimited Command requests; parallel background agents, subagents, browser use, scheduled tasks, Remote Control, Remote Agents; app, Mobile, CLI, IDE Extensions, Python SDK; Gemini Helium, Gemini 4 Hydrogen"
       },
       "overage": null,
-      "_last_seen_on_page": "2026-12-20"
+      "_last_seen_on_page": "2026-12-23"
     },
     {
       "id": "antigravity-pro",
@@ -38,7 +38,7 @@
       "includes": {
         "premium_requests": null,
         "tokens_included": null,
-        "notes": "Generous agent quota refreshed every 5 hours and higher weekly limits than Individual; optional AI credit overages above baseline quota; /boost deep reasoning, multi-agent teamwork, Remote Control; Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium, Gemini 4 Hydrogen, Orchestrator; Gemini 4 Neon, Gemini 4 Carbon and Orchestrator on paid plans or eligible premium-device trials; Claude Sonnet 5.5 & Opus 5.5 on non-trial subscriptions only"
+        "notes": "Generous agent quota refreshed every 5 hours and higher weekly limits than Individual; optional AI credit overages above baseline quota; /boost deep reasoning, multi-agent teamwork, Remote Control, cloud scheduled automations; Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium, Gemini 4 Hydrogen, Orchestrator; Gemini 4 Neon, Gemini 4 Carbon and Orchestrator on paid plans or eligible premium-device trials; Claude Sonnet 5.5 & Opus 5.5 on non-trial subscriptions only"
       },
       "overage": {
         "unit": null,
@@ -48,7 +48,7 @@
         "input_per_million": null,
         "output_per_million": null
       },
-      "_last_seen_on_page": "2026-12-20"
+      "_last_seen_on_page": "2026-12-23"
     },
     {
       "id": "antigravity-ultra",
@@ -72,7 +72,7 @@
         "input_per_million": null,
         "output_per_million": null
       },
-      "_last_seen_on_page": "2026-12-20"
+      "_last_seen_on_page": "2026-12-23"
     },
     {
       "id": "antigravity-enterprise",
@@ -85,7 +85,7 @@
         "notes": "Consumption-based API pricing via Google Cloud; Standard/Plus plans starting at $30/seat/mo, pay-as-you-go has $0 seat fee; first-party Gemini models draw from pooled seat credits ($10/mo Standard, $15/mo Plus) or pay-as-you-go; Claude Sonnet 5.5 & Opus 5.5 require administrator opt-in, billed by token consumption; spend caps across API and subscription plans; centralized admin controls with eligible subscription plans; Google Cloud Project integration; access under Google Cloud Terms of Service; Antigravity 2.0 and CLI via Gemini Enterprise Agent Platform; IDE extensions; included in select Gemini Enterprise app subscriptions; Orchestrator fixed to Gemini 4 Carbon (planner) with Gemini 4 Hydrogen (executor); rolling out to select customers (2026-08-05)"
       },
       "overage": null,
-      "_last_seen_on_page": "2026-12-20",
+      "_last_seen_on_page": "2026-12-23",
       "platform_plan": true
     },
     {
@@ -110,7 +110,7 @@
         "input_per_million": null,
         "output_per_million": null
       },
-      "_last_seen_on_page": "2026-12-20"
+      "_last_seen_on_page": "2026-12-23"
     },
     {
       "id": "antigravity-team-standard",
@@ -127,7 +127,7 @@
         "notes": "Annual billing: $20/mo; per-user usage limits; centralized admin controls; company data not used for AI model training by default; up to 200 seats; Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium, Gemini 4 Hydrogen, Orchestrator; Claude Sonnet 5.5 & Opus 5.5 off by default, pay-as-you-go with prepaid credits when enabled by administrator, unavailable during trials; requires Workspace admin enablement; rolling out"
       },
       "overage": null,
-      "_last_seen_on_page": "2026-12-20",
+      "_last_seen_on_page": "2026-12-23",
       "platform_plan": true
     },
     {
@@ -145,7 +145,7 @@
         "notes": "Annual billing: $100/mo; 5x more usage than Gemini Team Standard; per-user usage limits; centralized admin controls; company data not used for AI model training by default; up to 200 seats; Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium, Gemini 4 Hydrogen, Orchestrator; Claude Sonnet 5.5 & Opus 5.5 off by default, pay-as-you-go with prepaid credits when enabled by administrator, unavailable during trials; requires Workspace admin enablement; rolling out"
       },
       "overage": null,
-      "_last_seen_on_page": "2026-12-20",
+      "_last_seen_on_page": "2026-12-23",
       "platform_plan": true
     },
     {
@@ -170,7 +170,7 @@
         "input_per_million": null,
         "output_per_million": null
       },
-      "_last_seen_on_page": "2026-12-20"
+      "_last_seen_on_page": "2026-12-23"
     }
   ],
   "capabilities": {

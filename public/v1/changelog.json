@@ -1,10 +1,28 @@
 {
   "meta": {
-    "version": "2026-12-20",
-    "updated_at": "2026-12-20T08:02:35Z",
+    "version": "2026-12-23",
+    "updated_at": "2026-12-23T11:22:17Z",
     "source": "https://taimi.market"
   },
   "changes": [
+    {
+      "date": "2026-12-23",
+      "tool": "claude-code",
+      "type": "pricing_change",
+      "description": "plan added: claude-code-api-opus56 (API (Opus 5.6)); plan added: claude-code-api-sonnet56 (API (Sonnet 5.6))",
+      "details": {
+        "source": "https://claude.com/pricing"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "tool": "mistral-vibe",
+      "type": "pricing_change",
+      "description": "platform.note: Pro/Team plans include Mistral Vibe; API plans are standalone → Pro/Max/Team plans include Mistral Vibe; API plans are standalone; plan added: mistral-max (Max)",
+      "details": {
+        "source": "https://mistral.ai/pricing"
+      }
+    },
     {
       "date": "2026-12-20",
       "tool": "augment-code",

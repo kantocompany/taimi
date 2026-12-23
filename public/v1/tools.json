@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "2026-12-20",
-    "updated_at": "2026-12-20T00:00:00Z",
+    "version": "2026-12-23",
+    "updated_at": "2026-12-23T00:00:00Z",
     "currency": "USD",
     "schema_version": "1.2",
     "source": "https://taimi.market",
@@ -450,7 +450,7 @@
             "input_per_million": 4.00,
             "output_per_million": 20.00,
             "model": "claude-opus-5-5",
-            "notes": "Latest Opus model; Fast mode: 2x pricing for ~2.5x faster output; cache reads priced at 0.05x base input rate",
+            "notes": "Legacy model as of 2026-12-23 (superseded by Opus 5.6); Fast mode: 2x pricing for ~2.5x faster output; cache reads priced at 0.05x base input rate",
             "price_per_unit": null
           }
         },
@@ -466,7 +466,7 @@
             "input_per_million": 2.00,
             "output_per_million": 10.00,
             "model": "claude-sonnet-5-5",
-            "notes": "Latest Sonnet model; cache reads priced at 0.05x base input rate",
+            "notes": "Legacy model as of 2026-12-23 (superseded by Sonnet 5.6); cache reads priced at 0.05x base input rate",
             "price_per_unit": null
           }
         },
@@ -499,6 +499,38 @@
             "output_per_million": 40.0,
             "model": "claude-fable-5-2",
             "notes": "Current flagship model; Fast mode: 2x pricing for up to 2.5x faster output; cache reads priced at 0.025x base input rate",
+            "price_per_unit": null
+          }
+        },
+        {
+          "id": "claude-code-api-opus56",
+          "name": "API (Opus 5.6)",
+          "category": "usage",
+          "base_price": null,
+          "includes": null,
+          "overage": {
+            "unit": "token",
+            "mechanism": "unverified",
+            "input_per_million": null,
+            "output_per_million": null,
+            "model": "claude-opus-5-6",
+            "notes": "Latest Opus model; cache reads priced at 0.05x base input rate",
+            "price_per_unit": null
+          }
+        },
+        {
+          "id": "claude-code-api-sonnet56",
+          "name": "API (Sonnet 5.6)",
+          "category": "usage",
+          "base_price": null,
+          "includes": null,
+          "overage": {
+            "unit": "token",
+            "mechanism": "unverified",
+            "input_per_million": null,
+            "output_per_million": null,
+            "model": "claude-sonnet-5-6",
+            "notes": "Latest Sonnet model; cache reads priced at 0.05x base input rate",
             "price_per_unit": null
           }
         }
@@ -876,7 +908,7 @@
           "includes": {
             "premium_requests": null,
             "tokens_included": null,
-            "notes": "Baseline agent quota refreshed weekly; unlimited Tab completions; unlimited Command requests; parallel background agents, subagents, browser use, scheduled tasks; app, CLI, IDE Extensions, Python SDK; Gemini Helium, Gemini 4 Hydrogen"
+            "notes": "Baseline agent quota refreshed weekly; unlimited Tab completions; unlimited Command requests; parallel background agents, subagents, browser use, scheduled tasks, Remote Control, Remote Agents; app, Mobile, CLI, IDE Extensions, Python SDK; Gemini Helium, Gemini 4 Hydrogen"
           },
           "overage": null
         },
@@ -892,7 +924,7 @@
           "includes": {
             "premium_requests": null,
             "tokens_included": null,
-            "notes": "Generous agent quota refreshed every 5 hours and higher weekly limits than Individual; optional AI credit overages above baseline quota; /boost deep reasoning, multi-agent teamwork, Remote Control; Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium, Gemini 4 Hydrogen, Orchestrator; Gemini 4 Neon, Gemini 4 Carbon and Orchestrator on paid plans or eligible premium-device trials; Claude Sonnet 5.5 & Opus 5.5 on non-trial subscriptions only"
+            "notes": "Generous agent quota refreshed every 5 hours and higher weekly limits than Individual; optional AI credit overages above baseline quota; /boost deep reasoning, multi-agent teamwork, Remote Control, cloud scheduled automations; Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium, Gemini 4 Hydrogen, Orchestrator; Gemini 4 Neon, Gemini 4 Carbon and Orchestrator on paid plans or eligible premium-device trials; Claude Sonnet 5.5 & Opus 5.5 on non-trial subscriptions only"
           },
           "overage": {
             "unit": null,
@@ -1367,7 +1399,7 @@
         "bundled_with": [
           "Le Chat web/desktop"
         ],
-        "note": "Pro/Team plans include Mistral Vibe; API plans are standalone"
+        "note": "Pro/Max/Team plans include Mistral Vibe; API plans are standalone"
       },
       "plans": [
         {
@@ -1400,7 +1432,7 @@
           "includes": {
             "premium_requests": null,
             "tokens_included": null,
-            "notes": "Mistral Vibe (CLI/IDE/web coding); spreadsheets and slides generation; up to 15GB document storage; $25.5/mo API credits included; $5.99/mo for verified students; chat and email support"
+            "notes": "Mistral Vibe (CLI/IDE/web coding); Mistral 5 Flash and Nano models; spreadsheets and slides generation; up to 15GB document storage; $25.5/mo API credits included; $5.99/mo for verified students; chat and email support"
           },
           "overage": {
             "unit": "token",
@@ -1425,7 +1457,7 @@
           "includes": {
             "premium_requests": null,
             "tokens_included": null,
-            "notes": "Collaborative workspace, 30GB storage per user, domain verification, Admin API, data export; $50/mo minimum"
+            "notes": "Collaborative workspace, Mistral 5 Flash and Nano models, 30GB storage per user, domain verification, Admin API, data export; $50/mo minimum"
           },
           "overage": {
             "unit": "token",
@@ -1447,6 +1479,23 @@
             "premium_requests": null,
             "tokens_included": null,
             "notes": "Custom pricing, private deployments, custom models/agents/workflows and UI; SAML SSO, audit logs, white label, custom SLAs; Mistral Vibe for IDE, async coding agents"
+          },
+          "overage": null
+        },
+        {
+          "id": "mistral-max",
+          "name": "Max",
+          "category": "individual",
+          "platform_plan": true,
+          "base_price": {
+            "amount": null,
+            "period": "monthly",
+            "per": "user"
+          },
+          "includes": {
+            "premium_requests": null,
+            "tokens_included": null,
+            "notes": "Everything in Pro; 5x Pro usage in Vibe (CLI/IDE/web); priority access at peak times; faster responses; Mistral 5 Flash and Nano models"
           },
           "overage": null
         }
