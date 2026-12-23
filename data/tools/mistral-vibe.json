@@ -106,7 +106,7 @@
       "category": "individual",
       "platform_plan": true,
       "base_price": {
-        "amount": null,
+        "amount": 74.99,
         "period": "monthly",
         "per": "user"
       },
