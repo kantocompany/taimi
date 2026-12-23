@@ -79,7 +79,7 @@ jobs:
             A verbatim render of vendor.pricing_url is at fetched/${{ matrix.tool }}.md if present.
             Pages named with https:// in verification_override are rendered to fetched/${{ matrix.tool }}__*.md (file name = page URL).
           claude_args: |
-            --model claude-sonnet-5-5
+            --model claude-sonnet-5-6
             --max-turns 25  # research-max-turns
             --max-budget-usd 1.00
             --allowedTools "Read,Write,Glob,Grep,WebSearch,WebFetch,Bash(jq *)"
@@ -168,7 +168,7 @@ jobs:
             If the change you are reviewing has a "plan_id" key, copy it verbatim into your verdict entry. If it does not (vendor.*, platform.*, capabilities.*, verification_override changes), omit the plan_id key — do not invent one.
             If you cannot fetch the page or verify a claim, set confirmed to false.
           claude_args: |
-            --model claude-sonnet-5-5
+            --model claude-sonnet-5-6
             --max-turns 20  # validate-max-turns
             --max-budget-usd 0.15
             --allowedTools "Write,WebSearch,WebFetch"
