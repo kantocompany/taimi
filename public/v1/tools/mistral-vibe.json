@@ -19,7 +19,7 @@
       "pricing_url": "https://mistral.ai/pricing"
     },
     "platform": {
-      "name": "Le Chat",
+      "name": "Vibe",
       "bundled_with": [
         "Le Chat web/desktop"
       ],
@@ -39,7 +39,7 @@
         "includes": {
           "premium_requests": null,
           "tokens_included": null,
-          "notes": "Le Chat Free — limited coding sessions, chat, search, image generation, Mistral Studio access; $10/mo API credits included; 100+ connectors"
+          "notes": "Vibe Free — limited coding sessions, chat, search, image generation, Mistral Studio access; $10/mo API credits included; 100+ connectors"
         },
         "overage": null
       },

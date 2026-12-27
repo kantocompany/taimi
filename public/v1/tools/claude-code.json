@@ -26,7 +26,8 @@
         "Design",
         "Science",
         "Research",
-        "Projects"
+        "Projects",
+        "Claude Duet"
       ],
       "note": "Pro/Max/Teams are platform subscriptions; API plan is standalone pay-per-use; Cowork being renamed to Claude, rolling out to Pro/Max as of 2026-10-21"
     },
@@ -150,7 +151,7 @@
         "includes": {
           "premium_requests": null,
           "tokens_included": null,
-          "notes": "SSO, domain capture, SCIM, audit logs, RBAC, data retention controls, Compliance API, network-level access control, IP allowlisting, spend controls, Google Docs cataloging, HIPAA-ready, Claude Security (beta); API usage billed separately; billed annually; 20 seat minimum"
+          "notes": "SSO, domain capture, SCIM, audit logs, RBAC, data retention controls, Compliance API, network-level access control, IP allowlisting, spend controls, Google Docs cataloging, HIPAA-ready, Claude Security (beta), Claude Duet (private beta, on request); API usage billed separately; billed annually; 20 seat minimum"
         },
         "overage": null
       },

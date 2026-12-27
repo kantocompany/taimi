@@ -107,7 +107,8 @@
           "Design",
           "Science",
           "Research",
-          "Projects"
+          "Projects",
+          "Claude Duet"
         ],
         "note": "Pro/Max/Teams are platform subscriptions; API plan is standalone pay-per-use; Cowork being renamed to Claude, rolling out to Pro/Max as of 2026-10-21"
       },
@@ -231,7 +232,7 @@
           "includes": {
             "premium_requests": null,
             "tokens_included": null,
-            "notes": "SSO, domain capture, SCIM, audit logs, RBAC, data retention controls, Compliance API, network-level access control, IP allowlisting, spend controls, Google Docs cataloging, HIPAA-ready, Claude Security (beta); API usage billed separately; billed annually; 20 seat minimum"
+            "notes": "SSO, domain capture, SCIM, audit logs, RBAC, data retention controls, Compliance API, network-level access control, IP allowlisting, spend controls, Google Docs cataloging, HIPAA-ready, Claude Security (beta), Claude Duet (private beta, on request); API usage billed separately; billed annually; 20 seat minimum"
           },
           "overage": null
         },
@@ -574,7 +575,7 @@
             "unit": "token",
             "mechanism": "byok",
             "price_per_unit": null,
-            "notes": "BYOK or managed inference at cost via Cline account; cost depends on chosen provider",
+            "notes": "BYOK; managed inference via Cline account for existing users only, until 2027-01-15; cost depends on chosen provider",
             "input_per_million": null,
             "output_per_million": null
           }
@@ -654,11 +655,11 @@
           "includes": {
             "premium_requests": null,
             "tokens_included": null,
-            "notes": "Devin usage quota + Devin Desktop (formerly Windsurf IDE) quota included; full model availability (OpenAI, Claude, Gemini, SpaceXAI frontier); free SWE-2 in Devin Desktop/CLI through 2026-10-16; leading open source models; Devin Cloud (cloud agents); Slack, Linear, MCP integrations; up to 10 concurrent sessions; 2 concurrent sessions in Free mode; use your ChatGPT plan; 1 member"
+            "notes": "Devin usage quota + Devin Desktop (formerly Windsurf IDE) quota included; full model availability (OpenAI, Claude, Gemini, SpaceXAI frontier); free SWE-2 in Devin Desktop/CLI through 2026-10-16; free SWE model; leading open source models; usage allowance refreshes daily and weekly; Devin Cloud (cloud agents); Slack, Linear, MCP integrations; up to 10 concurrent sessions; 2 concurrent sessions in Free mode; use your ChatGPT plan; 1 member"
           },
           "overage": {
             "unit": "acu",
-            "mechanism": "unverified",
+            "mechanism": "add_on",
             "price_per_unit": null,
             "notes": "Purchase extra usage at API pricing beyond included quota; UNVERIFIED_OVERAGE: per-ACU rate and billing mechanism not published on pricing page",
             "input_per_million": null,
@@ -678,11 +679,11 @@
           "includes": {
             "premium_requests": null,
             "tokens_included": null,
-            "notes": "Increased Devin + Devin Desktop (formerly Windsurf IDE) quotas vs Pro; all Pro features; up to 10 concurrent sessions; 4 concurrent sessions in Free mode; use your ChatGPT plan; 1 member; Devin Bots"
+            "notes": "Increased Devin + Devin Desktop (formerly Windsurf IDE) quotas vs Pro; all Pro features; usage allowance refreshes weekly; up to 10 concurrent sessions; 4 concurrent sessions in Free mode; use your ChatGPT plan; 1 member; Devin Bots"
           },
           "overage": {
             "unit": "acu",
-            "mechanism": "unverified",
+            "mechanism": "add_on",
             "price_per_unit": null,
             "notes": "Purchase extra usage at API pricing beyond included quota; UNVERIFIED_OVERAGE: per-ACU rate and billing mechanism not published on pricing page",
             "input_per_million": null,
@@ -702,11 +703,11 @@
           "includes": {
             "premium_requests": null,
             "tokens_included": null,
-            "notes": "All Pro features; up to 100 users; shared collaboration; multiplayer sessions; SAML/OIDC SSO; cost controls with 3 usage tiers; Slack channel support; centralized billing; admin dashboard with analytics; priority support; unlimited concurrent sessions; 2 concurrent sessions in Free mode per user; use your ChatGPT plan; Devin Bots"
+            "notes": "All Pro features; up to 100 users; no per-seat price; no per-member allowance, usage draws from shared on-demand credits; subscription fee is added to those credits monthly; shared collaboration; multiplayer sessions; SAML/OIDC SSO; cost controls with 3 usage tiers; Slack channel support; centralized billing; admin dashboard with analytics; priority support; unlimited concurrent sessions; 2 concurrent sessions in Free mode per user; use your ChatGPT plan; Devin Bots"
           },
           "overage": {
             "unit": "acu",
-            "mechanism": "unverified",
+            "mechanism": "add_on",
             "price_per_unit": null,
             "notes": "Purchase extra usage at API pricing beyond included quota; UNVERIFIED_OVERAGE: per-ACU rate and billing mechanism not published on pricing page",
             "input_per_million": null,
@@ -924,7 +925,7 @@
           "includes": {
             "premium_requests": null,
             "tokens_included": null,
-            "notes": "Generous agent quota refreshed every 5 hours and higher weekly limits than Individual; optional AI credit overages above baseline quota; /boost deep reasoning, multi-agent teamwork, Remote Control, cloud scheduled automations; Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium, Gemini 4 Hydrogen, Orchestrator; Gemini 4 Neon, Gemini 4 Carbon and Orchestrator on paid plans or eligible premium-device trials; Claude Sonnet 5.5 & Opus 5.5 on non-trial subscriptions only"
+            "notes": "Generous agent quota refreshed every 5 hours and higher weekly limits than Individual; optional AI credit overages above baseline quota; /boost deep reasoning, multi-agent teamwork, Remote Control, cloud scheduled automations; Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium, Gemini 4 Hydrogen, Orchestrator; Gemini 4 Neon, Gemini 4 Carbon and Orchestrator on paid plans or eligible premium-device trials; Claude Sonnet 5.5 & Opus 5.5 on non-trial subscriptions only; Google AI subscription also covering Gemini app, cloud storage and YouTube Premium benefits"
           },
           "overage": {
             "unit": null,
@@ -933,7 +934,8 @@
             "notes": "UNVERIFIED_OVERAGE: credit add-on pricing not confirmed on vendor page; docs page confirms credits are purchased for overage, consumed at Gemini Enterprise Agent Platform consumption pricing (rate undisclosed); prior research: $25/2,500 credits ($0.01/credit); credit unit type undetermined",
             "input_per_million": null,
             "output_per_million": null
-          }
+          },
+          "platform_plan": true
         },
         {
           "id": "antigravity-ultra",
@@ -947,7 +949,7 @@
           "includes": {
             "premium_requests": null,
             "tokens_included": null,
-            "notes": "Ultra 5x tier: 5x usage limits vs Google AI Pro; highest agent quota refreshed every 5 hours and maximum weekly limits; flexible AI credit pool; Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium, Gemini 4 Hydrogen, Orchestrator; full access to third-party partner models (Claude Sonnet 5.5 & Opus 5.5)"
+            "notes": "Ultra 5x tier: 5x usage limits vs Google AI Pro; highest agent quota refreshed every 5 hours and maximum weekly limits; flexible AI credit pool; Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium, Gemini 4 Hydrogen, Orchestrator; full access to third-party partner models (Claude Sonnet 5.5 & Opus 5.5); Google AI subscription also covering Gemini app, cloud storage and YouTube Premium benefits"
           },
           "overage": {
             "unit": null,
@@ -956,7 +958,8 @@
             "notes": "UNVERIFIED_OVERAGE: credit add-on pricing not confirmed on vendor page; docs page confirms credits are purchased for overage, consumed at Gemini Enterprise Agent Platform consumption pricing (rate undisclosed); prior research: $25/2,500 credits ($0.01/credit); credit unit type undetermined",
             "input_per_million": null,
             "output_per_million": null
-          }
+          },
+          "platform_plan": true
         },
         {
           "id": "antigravity-enterprise",
@@ -983,7 +986,7 @@
           "includes": {
             "premium_requests": null,
             "tokens_included": null,
-            "notes": "Ultra 20x tier: 20x usage limits vs Google AI Pro; highest rate limits to agent model in Antigravity; flexible AI credit pool; Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium, Gemini 4 Hydrogen, Orchestrator; full access to third-party partner models (Claude Sonnet 5.5 & Opus 5.5)"
+            "notes": "Ultra 20x tier: 20x usage limits vs Google AI Pro; highest rate limits to agent model in Antigravity; flexible AI credit pool; Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium, Gemini 4 Hydrogen, Orchestrator; full access to third-party partner models (Claude Sonnet 5.5 & Opus 5.5); Google AI subscription also covering Gemini app, cloud storage and YouTube Premium benefits"
           },
           "overage": {
             "unit": null,
@@ -992,7 +995,8 @@
             "notes": "UNVERIFIED_OVERAGE: credit add-on pricing not confirmed on vendor page; docs page confirms credits are purchased for overage, consumed at Gemini Enterprise Agent Platform consumption pricing (rate undisclosed); prior research: $25/2,500 credits ($0.01/credit); credit unit type undetermined",
             "input_per_million": null,
             "output_per_million": null
-          }
+          },
+          "platform_plan": true
         },
         {
           "id": "antigravity-team-standard",
@@ -1122,7 +1126,7 @@
           "includes": {
             "premium_requests": null,
             "tokens_included": null,
-            "notes": "Pooled usage, invoice/PO billing, SCIM seat management, AI code tracking API, audit logs, service accounts, auto-run/browser/network controls, repository/model/MCP access controls, access/network/audit controls for Grok Bot, priority support, account management, Bugbot on custom plan, custom rate limits, SSO, data residency, volume pricing"
+            "notes": "Pooled usage, invoice/PO billing, SCIM seat management, AI code tracking API, audit logs, service accounts, auto-run/browser/network controls, repository/model/MCP access controls, access/network/audit controls for Grok Bot, priority support, account management, Bugbot on custom plan, custom rate limits, dedicated infrastructure, SSO, data residency, volume pricing"
           },
           "overage": null
         },
@@ -1395,7 +1399,7 @@
         "pricing_url": "https://mistral.ai/pricing"
       },
       "platform": {
-        "name": "Le Chat",
+        "name": "Vibe",
         "bundled_with": [
           "Le Chat web/desktop"
         ],
@@ -1415,7 +1419,7 @@
           "includes": {
             "premium_requests": null,
             "tokens_included": null,
-            "notes": "Le Chat Free — limited coding sessions, chat, search, image generation, Mistral Studio access; $10/mo API credits included; 100+ connectors"
+            "notes": "Vibe Free — limited coding sessions, chat, search, image generation, Mistral Studio access; $10/mo API credits included; 100+ connectors"
           },
           "overage": null
         },
@@ -1563,7 +1567,7 @@
           "includes": {
             "premium_requests": null,
             "tokens_included": null,
-            "notes": "ChatGPT Pro 100 subscription; GPT-6.1 Sol and GPT-6 Luna (same as Plus); priority processing; no five-hour usage limit; monthly API credits (amount varies by tier)"
+            "notes": "ChatGPT Pro 100 subscription; GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Sol and GPT-6 Luna (same as Plus); priority processing; no five-hour usage limit; monthly API credits (amount varies by tier)"
           },
           "overage": null
         },
@@ -1580,7 +1584,7 @@
           "includes": {
             "premium_requests": null,
             "tokens_included": null,
-            "notes": "Standard seat; annual billing: $20/user/mo; from 1 paid seat (Standard or Premium); desktop and mobile access; larger VMs for faster tasks; same usage limits as Plus; secure workspace; SAML SSO; MFA; no training on business data by default; credit flexibility; limited-time: up to $500 credits for new Codex teams (no published end date); sign up by 2026-12-07 for 2x included usage and fast mode through 2026-12-31"
+            "notes": "Standard seat; annual billing: $20/user/mo; from 1 paid seat (Standard or Premium); desktop and mobile access; larger VMs for faster tasks; same usage limits as Plus; secure workspace; SAML SSO; MFA; no training on business data by default; credit flexibility; limited-time: up to $500 credits for new Codex teams (no published end date); sign up by 2026-12-07 for 2x included usage and fast mode through 2026-12-31; Fast mode at Standard rate through 2026-12-31"
           },
           "overage": null
         },
@@ -1660,7 +1664,7 @@
           "includes": {
             "premium_requests": null,
             "tokens_included": null,
-            "notes": "ChatGPT Pro 200 subscription; GPT-6.1 Sol and GPT-6 Luna (same as Plus); priority processing; no five-hour usage limit; Ultrafast for GPT-6.2 Sol in Codex only; monthly API credits (amount varies by tier)"
+            "notes": "ChatGPT Pro 200 subscription; GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Sol and GPT-6 Luna (same as Plus); priority processing; no five-hour usage limit; Ultrafast for GPT-6.2 Sol in Codex only; monthly API credits (amount varies by tier)"
           },
           "overage": null
         },
@@ -1694,7 +1698,7 @@
           "includes": {
             "premium_requests": null,
             "tokens_included": null,
-            "notes": "Premium seat; annual billing: $100/user/mo; from 1 paid seat (Standard or Premium); higher Work and Codex usage than Standard; no five-hour usage limit; sign up by 2026-12-07 for 2x included usage and fast mode through 2026-12-31"
+            "notes": "Premium seat; annual billing: $100/user/mo; from 1 paid seat (Standard or Premium); higher Work and Codex usage than Standard; no five-hour usage limit; sign up by 2026-12-07 for 2x included usage and fast mode through 2026-12-31; Fast mode at Standard rate through 2026-12-31"
           },
           "overage": null
         }
@@ -1732,7 +1736,7 @@
           "includes": {
             "premium_requests": null,
             "tokens_included": null,
-            "notes": "$20/mo credits included, full Agent access, 5 collaborators, up to 2 parallel agents"
+            "notes": "$20/mo credits included, full Agent access, 5 collaborators, up to 2 parallel agents, up to 30 hours of chat and 60 projects on Free Mode, unlimited workspaces, AI integrations"
           },
           "overage": {
             "unit": "request",
@@ -1755,7 +1759,7 @@
           "includes": {
             "premium_requests": null,
             "tokens_included": null,
-            "notes": "$100/mo credits, up to 15 collaborators, 50 viewers, premium support, up to 10 parallel agents, database rollback up to 28 days"
+            "notes": "$100/mo credits, up to 15 collaborators, 50 viewers, premium support, up to 10 parallel agents, database rollback up to 28 days, more Free Mode usage than Core"
           },
           "overage": {
             "unit": "request",
@@ -1774,7 +1778,7 @@
           "includes": {
             "premium_requests": null,
             "tokens_included": null,
-            "notes": "Custom pricing, dedicated support, SSO/SAML, SCIM, audit logs, single-tenant environments, custom seat limits, static outbound IPs, Bring Your Own Cloud option"
+            "notes": "Custom pricing, dedicated support, SSO/SAML, SCIM, audit logs, single-tenant environments, custom seat limits, static outbound IPs, Bring Your Own Cloud option, private networking options, advanced privacy controls, centralized security management"
           },
           "overage": null
         }

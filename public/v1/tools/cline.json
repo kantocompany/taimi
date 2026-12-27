@@ -37,7 +37,7 @@
           "unit": "token",
           "mechanism": "byok",
           "price_per_unit": null,
-          "notes": "BYOK or managed inference at cost via Cline account; cost depends on chosen provider",
+          "notes": "BYOK; managed inference via Cline account for existing users only, until 2027-01-15; cost depends on chosen provider",
           "input_per_million": null,
           "output_per_million": null
         }

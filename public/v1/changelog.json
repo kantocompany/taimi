@@ -1,10 +1,46 @@
 {
   "meta": {
-    "version": "2026-12-23",
-    "updated_at": "2026-12-23T13:20:56Z",
+    "version": "2026-12-27",
+    "updated_at": "2026-12-27T11:21:52Z",
     "source": "https://taimi.market"
   },
   "changes": [
+    {
+      "date": "2026-12-27",
+      "tool": "antigravity",
+      "type": "pricing_change",
+      "description": "plans[antigravity-pro].platform_plan: added true; plans[antigravity-ultra].platform_plan: added true; plans[antigravity-ultra-20x].platform_plan: added true",
+      "details": {
+        "source": "https://antigravity.google/pricing"
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "tool": "claude-code",
+      "type": "pricing_change",
+      "description": "platform.bundled_with: added Claude Duet",
+      "details": {
+        "source": "https://claude.com/pricing"
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "tool": "devin",
+      "type": "pricing_change",
+      "description": "plans[devin-pro].overage.mechanism: unverified → add_on; plans[devin-max].overage.mechanism: unverified → add_on; plans[devin-teams].overage.mechanism: unverified → add_on",
+      "details": {
+        "source": "https://devin.ai/pricing"
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "tool": "mistral-vibe",
+      "type": "pricing_change",
+      "description": "platform.name: Le Chat → Vibe",
+      "details": {
+        "source": "https://mistral.ai/pricing"
+      }
+    },
     {
       "date": "2026-12-23",
       "tool": "claude-code",

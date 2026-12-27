@@ -47,7 +47,7 @@
         "includes": {
           "premium_requests": null,
           "tokens_included": null,
-          "notes": "Generous agent quota refreshed every 5 hours and higher weekly limits than Individual; optional AI credit overages above baseline quota; /boost deep reasoning, multi-agent teamwork, Remote Control, cloud scheduled automations; Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium, Gemini 4 Hydrogen, Orchestrator; Gemini 4 Neon, Gemini 4 Carbon and Orchestrator on paid plans or eligible premium-device trials; Claude Sonnet 5.5 & Opus 5.5 on non-trial subscriptions only"
+          "notes": "Generous agent quota refreshed every 5 hours and higher weekly limits than Individual; optional AI credit overages above baseline quota; /boost deep reasoning, multi-agent teamwork, Remote Control, cloud scheduled automations; Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium, Gemini 4 Hydrogen, Orchestrator; Gemini 4 Neon, Gemini 4 Carbon and Orchestrator on paid plans or eligible premium-device trials; Claude Sonnet 5.5 & Opus 5.5 on non-trial subscriptions only; Google AI subscription also covering Gemini app, cloud storage and YouTube Premium benefits"
         },
         "overage": {
           "unit": null,
@@ -56,7 +56,8 @@
           "notes": "UNVERIFIED_OVERAGE: credit add-on pricing not confirmed on vendor page; docs page confirms credits are purchased for overage, consumed at Gemini Enterprise Agent Platform consumption pricing (rate undisclosed); prior research: $25/2,500 credits ($0.01/credit); credit unit type undetermined",
           "input_per_million": null,
           "output_per_million": null
-        }
+        },
+        "platform_plan": true
       },
       {
         "id": "antigravity-ultra",
@@ -70,7 +71,7 @@
         "includes": {
           "premium_requests": null,
           "tokens_included": null,
-          "notes": "Ultra 5x tier: 5x usage limits vs Google AI Pro; highest agent quota refreshed every 5 hours and maximum weekly limits; flexible AI credit pool; Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium, Gemini 4 Hydrogen, Orchestrator; full access to third-party partner models (Claude Sonnet 5.5 & Opus 5.5)"
+          "notes": "Ultra 5x tier: 5x usage limits vs Google AI Pro; highest agent quota refreshed every 5 hours and maximum weekly limits; flexible AI credit pool; Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium, Gemini 4 Hydrogen, Orchestrator; full access to third-party partner models (Claude Sonnet 5.5 & Opus 5.5); Google AI subscription also covering Gemini app, cloud storage and YouTube Premium benefits"
         },
         "overage": {
           "unit": null,
@@ -79,7 +80,8 @@
           "notes": "UNVERIFIED_OVERAGE: credit add-on pricing not confirmed on vendor page; docs page confirms credits are purchased for overage, consumed at Gemini Enterprise Agent Platform consumption pricing (rate undisclosed); prior research: $25/2,500 credits ($0.01/credit); credit unit type undetermined",
           "input_per_million": null,
           "output_per_million": null
-        }
+        },
+        "platform_plan": true
       },
       {
         "id": "antigravity-enterprise",
@@ -106,7 +108,7 @@
         "includes": {
           "premium_requests": null,
           "tokens_included": null,
-          "notes": "Ultra 20x tier: 20x usage limits vs Google AI Pro; highest rate limits to agent model in Antigravity; flexible AI credit pool; Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium, Gemini 4 Hydrogen, Orchestrator; full access to third-party partner models (Claude Sonnet 5.5 & Opus 5.5)"
+          "notes": "Ultra 20x tier: 20x usage limits vs Google AI Pro; highest rate limits to agent model in Antigravity; flexible AI credit pool; Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium, Gemini 4 Hydrogen, Orchestrator; full access to third-party partner models (Claude Sonnet 5.5 & Opus 5.5); Google AI subscription also covering Gemini app, cloud storage and YouTube Premium benefits"
         },
         "overage": {
           "unit": null,
@@ -115,7 +117,8 @@
           "notes": "UNVERIFIED_OVERAGE: credit add-on pricing not confirmed on vendor page; docs page confirms credits are purchased for overage, consumed at Gemini Enterprise Agent Platform consumption pricing (rate undisclosed); prior research: $25/2,500 credits ($0.01/credit); credit unit type undetermined",
           "input_per_million": null,
           "output_per_million": null
-        }
+        },
+        "platform_plan": true
       },
       {
         "id": "antigravity-team-standard",
