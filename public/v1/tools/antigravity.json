@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "2026-12-27",
-    "updated_at": "2026-12-27T00:00:00Z",
+    "version": "2026-12-30",
+    "updated_at": "2026-12-30T00:00:00Z",
     "currency": "USD",
     "schema_version": "1.2",
     "source": "https://taimi.market",
@@ -47,7 +47,7 @@
         "includes": {
           "premium_requests": null,
           "tokens_included": null,
-          "notes": "Generous agent quota refreshed every 5 hours and higher weekly limits than Individual; optional AI credit overages above baseline quota; /boost deep reasoning, multi-agent teamwork, Remote Control, cloud scheduled automations; Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium, Gemini 4 Hydrogen, Orchestrator; Gemini 4 Neon, Gemini 4 Carbon and Orchestrator on paid plans or eligible premium-device trials; Claude Sonnet 5.5 & Opus 5.5 on non-trial subscriptions only; Google AI subscription also covering Gemini app, cloud storage and YouTube Premium benefits"
+          "notes": "Generous agent quota refreshed every 5 hours and higher weekly limits than Individual; optional AI credit overages above baseline quota; /boost deep reasoning, multi-agent teamwork, Remote Control, cloud scheduled automations; Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium, Gemini 4 Hydrogen, Orchestrator; Gemini 4 Neon, Gemini 4 Carbon and Orchestrator on paid plans or eligible premium-device trials; Claude Sonnet 5.5 & Opus 5.5 on non-trial subscriptions only; Google AI subscription also covering Gemini app, cloud storage and YouTube Premium Lite benefits"
         },
         "overage": {
           "unit": null,
